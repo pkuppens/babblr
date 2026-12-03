@@ -9,5 +9,5 @@ sqlalchemy==2.1.9
 aiosqlite==0.22.1
 pydantic==2.14.4
 pydantic-settings==2.16.3
-edge-tts==7.3.1
+edge-tts==7.4.1
 tzdata==2026.6
