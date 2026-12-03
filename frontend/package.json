@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "axios": "^1.21.1",
-    "lucide-react": "^1.83.0",
+    "lucide-react": "^1.84.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hot-toast": "^2.6.1"
