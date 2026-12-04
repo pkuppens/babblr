@@ -1,7 +1,7 @@
 fastapi==0.165.0
 uvicorn[standard]==0.55.0
 python-multipart==0.0.34
-anthropic==2.14.0
+anthropic==2.15.0
 openai-whisper==20250625
 imageio-ffmpeg==0.8.2
 python-dotenv==1.2.4
@@ -9,5 +9,5 @@ sqlalchemy==2.1.9
 aiosqlite==0.22.1
 pydantic==2.14.4
 pydantic-settings==2.16.3
-edge-tts==7.3.1
+edge-tts==7.4.2
 tzdata==2026.6
