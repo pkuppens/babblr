@@ -1,11 +1,11 @@
-fastapi==0.165.1
-uvicorn[standard]==0.55.0
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
 python-multipart==0.0.34
-anthropic==2.17.0
+anthropic==2.18.0
 openai-whisper==20250625
 imageio-ffmpeg==0.8.2
 python-dotenv==1.2.4
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
 aiosqlite==0.22.1
 pydantic==2.14.4
 pydantic-settings==2.16.4
