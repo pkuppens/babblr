@@ -1,7 +1,7 @@
-fastapi==0.166.0
-uvicorn[standard]==0.56.0
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
 python-multipart==0.0.34
-anthropic==2.18.0
+anthropic==2.21.0
 openai-whisper==20250625
 imageio-ffmpeg==0.8.2
 python-dotenv==1.2.4
